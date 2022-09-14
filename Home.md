@@ -1,7 +1,7 @@
 # Microsoft Outlook
 **Yandex Outlook seetings link: https://yandex.com/support/mail/mail-clients/microsoft-outlook.html**
 
-Step 1. Configure your mailbox
+# Step 1. Configure your mailbox
 1.	Open the “Email clients” section in Yandex.Mail settings.
 2.	Select the following options: From the imap.yandex.com server via IMAP and App passwords and OAuth tokens.
 3.	Save changes.
