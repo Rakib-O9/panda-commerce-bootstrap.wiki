@@ -1,5 +1,5 @@
-Microsoft Outlook
-Yandex Outlook seetings link: https://yandex.com/support/mail/mail-clients/microsoft-outlook.html
+# Microsoft Outlook
+**Yandex Outlook seetings link: https://yandex.com/support/mail/mail-clients/microsoft-outlook.html**
 
 Step 1. Configure your mailbox
 1.	Open the “Email clients” section in Yandex.Mail settings.
