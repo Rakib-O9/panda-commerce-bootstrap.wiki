@@ -6,7 +6,9 @@
 2.	Select the following options: From the imap.yandex.com server via IMAP and App passwords and OAuth tokens.
 3.	Save changes.
 Note. If you want the emails to be kept for some time after they are deleted in the mail client, select Don't automatically delete emails marked as deleted in IMAP. Please note that they will be permanently deleted from the mailbox immediately after restarting the mail client.
-Step 2. Create an app password
+
+# Step 2. Create an app password
+
 1.	Go to [Account Management](https://passport.yandex.com/profile/).
 2.	Under Passwords and authorization, click Enable app passwords. Confirm the action and click Create a new password.
 If you have [two-factor authentication](https://yandex.com/support/passport/authorization/twofa.html) enabled, just click Create an app password.
@@ -15,7 +17,8 @@ If you have [two-factor authentication](https://yandex.com/support/passport/auth
 5.	Click Create. The app password will be displayed in a pop-up window.
 Restriction. You can only see the created password once. If you entered it incorrectly and closed the window, delete the current password and create a new one.
 
-Step 3. Configure IMAP-based client
+# Step 3. Configure IMAP-based client
+
 •	Outlook 2016
 Launch the program. Enter your email address, select Advanced parameters → Set up an account manually and click Connect.
 1.	Enter the app password that you [created](https://yandex.com/support/mail/mail-clients/microsoft-outlook.html#app-pass) for Yandex.Mail. Click Enable.
